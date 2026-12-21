@@ -1,8 +1,10 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  cacheMaxMemorySize: 10 * 1024 * 1024,
   experimental: {
+    cpus: 1,
+    imgOptConcurrency: 1,
     agentFeedback: true,
   },
   cacheComponents: true,
