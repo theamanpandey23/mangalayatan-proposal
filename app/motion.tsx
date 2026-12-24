@@ -36,7 +36,7 @@ export function MotionSystem({ children }: { children: ReactNode }) {
     function spotlight(event: PointerEvent) {
       if (!fine.matches || event.pointerType !== "mouse") return;
       const card = (event.target as Element).closest<HTMLElement>(
-        ".bento article,.split,.result",
+        ".bento article,.split",
       );
       if (!card) return;
       const rect = card.getBoundingClientRect();

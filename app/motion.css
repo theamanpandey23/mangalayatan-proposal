@@ -232,7 +232,6 @@ article svg {
     linear-gradient(120deg, #04142e, #0b2a56);
 }
 .split,
-.result,
 .bento article {
   position: relative;
   isolation: isolate;
@@ -253,7 +252,6 @@ article svg {
   border-right: 1px solid #ffcf97;
 }
 .split:before,
-.result:before,
 .bento article:before {
   content: "";
   position: absolute;
@@ -305,7 +303,6 @@ article svg {
 }
 @media (hover: hover) and (pointer: fine) {
   .split:hover:before,
-  .result:hover:before,
   .bento article:hover:before {
     opacity: 1;
   }
@@ -359,47 +356,6 @@ tbody tr {
 tbody tr:hover {
   background: #fff4e9;
 }
-.range {
-  appearance: none;
-  padding: 0;
-  min-height: 0;
-  height: 7px;
-  border: none;
-  cursor: pointer;
-  margin: 22px 0 12px;
-  background: linear-gradient(90deg, #ffac64, #f57916) no-repeat #e3eaf3;
-}
-.range::-webkit-slider-thumb {
-  appearance: none;
-  height: 20px;
-  width: 20px;
-  background: var(--orange);
-  border-radius: 50%;
-  border: 3px solid white;
-  box-shadow: 0 1px 9px #071b3c55;
-  transition: transform 0.2s;
-}
-.range:active::-webkit-slider-thumb {
-  transform: scale(1.2);
-}
-.result {
-  background:
-    radial-gradient(circle at 100% 0, #1d528e, transparent 70%), var(--navy);
-  box-shadow: 0 16px 38px #071b3c21;
-}
-.result .splitbar {
-  height: 8px;
-  border: none;
-  border-radius: 6px;
-  margin-bottom: 22px;
-  padding: 0;
-  background: linear-gradient(
-    90deg,
-    #ff9239 49.6%,
-    transparent 49.6% 50.4%,
-    #9fcbff 50.4%
-  );
-}
 input,
 textarea,
 select {
@@ -407,7 +363,7 @@ select {
     border-color 0.2s,
     box-shadow 0.2s;
 }
-input:not(.range):focus,
+input:focus,
 textarea:focus,
 select:focus {
   outline: none;
@@ -588,14 +544,6 @@ dialog:not([open])::backdrop {
     translate: 0 3%;
   }
 }
-@keyframes split-reveal {
-  from {
-    clip-path: inset(0 50% round 16px);
-  }
-  to {
-    clip-path: inset(0 round 16px);
-  }
-}
 @keyframes shine {
   0%,
   15% {
@@ -667,9 +615,6 @@ dialog:not([open])::backdrop {
   .split.entered div:last-child {
     animation: draw 0.86s var(--curve) backwards;
     transform-origin: right;
-  }
-  .result .splitbar {
-    animation: split-reveal 0.42s var(--curve);
   }
   .marquee.entered div {
     animation: pass 45s linear infinite;

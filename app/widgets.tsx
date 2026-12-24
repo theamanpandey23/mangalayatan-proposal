@@ -140,7 +140,7 @@ export function Enquiry() {
           <X />
         </button>
       </div>
-      <p>Preview only. Nothing is submitted or sent.</p>
+      <p>Online enquiry submission is currently unavailable.</p>
       <form
         hidden={!!preview}
         onSubmit={(e) => {
@@ -195,7 +195,7 @@ export function Enquiry() {
           <textarea name="Message" />
         </label>
         <button className="btn mt-5">
-          Preview enquiry <ArrowRight />
+          Submit Enquiry <ArrowRight />
         </button>
       </form>
       {preview && (

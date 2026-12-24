@@ -7,7 +7,6 @@ import {
   UsersRound,
   CalendarDays,
   ArrowUpRight,
-  ArrowRight,
   ArrowDown,
   MonitorCheck,
   Headset,
@@ -20,7 +19,7 @@ import {
   CheckCircle2,
 } from "lucide-react";
 import { Header, Partner, Gallery, Enquiry, Logo, Links } from "./widgets";
-import { Programmes, Estimate } from "./programmes";
+import { Programmes } from "./programmes";
 
 const trust = [
   [Award, "NAAC A+", "Accreditation"],
@@ -93,7 +92,7 @@ const faq = [
   ],
   [
     "How is the partner share calculated?",
-    "The proposal describes a flat 50% margin on confirmed admissions. The calculator uses annual tuition only. Confirm the eligible fee base and how direct payments affect the margin before signing.",
+    "The proposal describes a flat 50% margin on confirmed admissions. Confirm the eligible fee base and how direct payments affect the margin before signing.",
   ],
   [
     "Is the deposit refundable?",
@@ -193,7 +192,7 @@ function Hero() {
             <Award size={24} />
             <b>NAAC A+</b> Accredited
           </a>
-          <a href="#calculator" className="share">
+          <a href="#partnership" className="share">
             <span>
               <ChartNoAxesCombined />
             </span>
@@ -274,9 +273,6 @@ export default function Page() {
                   partnership agreement will determine the commercial terms.
                   Earnings are not guaranteed.
                 </p>
-                <a className="textlink" href="#calculator">
-                  Calculate your illustrative share <ArrowRight />
-                </a>
               </div>
               <div className="split">
                 <div>
@@ -326,9 +322,6 @@ export default function Page() {
           <Section tone="light" id="programmes">
             <Title label="Academic portfolio">Programmes and fees</Title>
             <Programmes />
-          </Section>
-          <Section id="calculator">
-            <Estimate />
           </Section>
           <Section tone="light" id="approvals">
             <Title label="University credentials">
@@ -459,13 +452,7 @@ export default function Page() {
             <div className="flex items-center justify-between flex-wrap gap-5">
               <div>
                 <Title label="Contact">Explore a partnership</Title>
-                <p>
-                  Preview your enquiry or visit the{" "}
-                  <a className="underline" href="https://www.muonline.ac.in/">
-                    official university website
-                  </a>{" "}
-                  to get in touch.
-                </p>
+                <p>Preview your enquiry.</p>
               </div>
               <Partner />
             </div>
@@ -480,9 +467,6 @@ export default function Page() {
           <div className="grid grid-cols-2 gap-3">
             <Links />
           </div>
-          <a className="textlink" href="https://www.muonline.ac.in/">
-            muonline.ac.in <ArrowUpRight />
-          </a>
         </footer>
         <Enquiry />
       </MotionSystem>
